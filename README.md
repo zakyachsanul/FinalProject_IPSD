@@ -60,4 +60,4 @@ Window yang diuji di notebook:
 
 ## Keamanan
 
-Password dan connection string tidak disimpan di repository. Gunakan Colab Secrets dan Streamlit Secrets.
+Password dan connection string tidak disimpan di repository, melainkan di Colab Secrets dan Streamlit Secrets.
