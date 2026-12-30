@@ -7,9 +7,9 @@ Data gempa USGS diproses dengan PySpark di Google Colab, disimpan di Supabase Po
 
 | Nama | NIM | Peran |
 |---|---|---|
-| Zaky Achsanul Daffa | L200240130 | Peran 1: Ingestion & Time-Window. Notebook ETL_Gempa_UTC.ipynb; pipeline.py dari awal sampai get_spark() (window UTC, request API, chunking, pagination, flattening JSON), dan DAG |
-| Irsyad Azka Saputra | L200240136 | Peran 2: Spark & Warehouse. pipeline.py dari transform() sampai akhir (quality gate, feature engineering, UPSERT, audit); SQL; Supabase, dan DAG |
-| Arya Ridwan Fauzi | L200240097 | Peran 3: Dashboard & Deployment. app.py, Streamlit Cloud, DAG |
+| Zaky Achsanul Daffa | L200240130 | Peran 1: Ingestion & Time-Window. Notebook ETL_Gempa_UTC.ipynb; pipeline.py dari awal sampai get_spark() (window UTC, request API, chunking, pagination, flattening JSON)|
+| Irsyad Azka Saputra | L200240136 | Peran 2: Spark & Warehouse. pipeline.py dari transform() sampai akhir (quality gate, feature engineering, UPSERT, audit); SQL; Supabase|
+| Arya Ridwan Fauzi | L200240097 | Peran 3: Dashboard & Deployment. app.py, Streamlit Cloud|
 
 **Dashboard:** (isi URL Streamlit Community Cloud)
 
