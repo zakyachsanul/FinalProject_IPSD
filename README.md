@@ -58,6 +58,9 @@ Window yang diuji di notebook:
 | Run utama dan re-run | 2026-12-01 sampai 2026-12-15 |
 | Perluasan | 2026-12-01 sampai 2026-12-30 |
 
+## link StreamLit
+https://finalprojectipsd-fl6u44enkgsc8njruxx44e.streamlit.app/
+
 ## Keamanan
 
 Password dan connection string tidak disimpan di repository, melainkan di Colab Secrets dan Streamlit Secrets.
